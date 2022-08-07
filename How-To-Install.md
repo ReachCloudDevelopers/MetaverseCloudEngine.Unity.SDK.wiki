@@ -6,6 +6,8 @@
 * Git (Latest Version): https://git-scm.com/downloads
 * .NET 6.0 SDK: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.302-windows-x64-installer
 
+### Installation Instructions
+
 1. Once all of the required software is installed, from the Unity Editor open the "Package Manager" by going to **Window > Package Manager**.
 
 ![image](https://user-images.githubusercontent.com/14853489/183299039-49ccf019-61fe-4d62-a63a-e444e1071667.png)
