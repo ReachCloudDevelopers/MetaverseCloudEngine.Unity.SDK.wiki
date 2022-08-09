@@ -1,4 +1,4 @@
-# Meta Assets
+# What are Metaverse Assets?
 
 Meta Assets are an object type within the Reach ecosystem. Think of a meta asset as a bundle comprised of art and behavior that can then be interacted with in the digital world.
 
@@ -9,7 +9,7 @@ There are 3 kinds of Meta Assets which will be detailed below:
 
 Each Meta Asset, while sharing some functionality, has unique characteristics that set it apart from other Meta Assets.
 
-# Meta Asset Components
+# Metaverse Asset Components
 
 ## Meta Space
 
