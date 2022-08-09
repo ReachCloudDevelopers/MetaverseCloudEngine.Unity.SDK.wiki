@@ -16,6 +16,8 @@ Each Meta Asset, while sharing some functionality, has unique characteristics th
 This component allows to upload your Unity scene to the REACH Explorer as a Meta Space.
 
 ### Fields
+* Blockchain Source - If this asset should be tied to the blockchain, this would be the source ID. For Cardano, this is known as the "Asset Unit".  NOTE: Only 1 metaverse asset can be uniquely tied to an NFT, and the user who wishes to tie the asset to an NFT must own that NFT in the wallet linked to their Reach Account.
+* Blockchain - The blockchain that the source will be found on.
 * Meta Data - Information about this Meta Space that can be queried via the Reach Cloud Engine API.
     * Name - The name of this asset.
     * Description - The asset's description.
