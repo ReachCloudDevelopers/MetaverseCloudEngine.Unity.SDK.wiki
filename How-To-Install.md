@@ -8,7 +8,7 @@
 
 ### Installation Instructions
 
-1. Once all of the required software is installed, from the Unity Editor open the "Package Manager" by going to **Window > Package Manager**.
+1. Once all of the required software is installed, **from the Unity Editor** open the "Package Manager" by going to **Window > Package Manager**.
 
 ![image](https://user-images.githubusercontent.com/14853489/183299039-49ccf019-61fe-4d62-a63a-e444e1071667.png)
 
