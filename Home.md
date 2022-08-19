@@ -10,3 +10,6 @@ Quick Start
 Unity
 * [Optimization Tips](https://github.com/ReachCloudDevelopers/MetaverseCloudEngine.Unity.SdkInstaller/wiki/Optimization-Tips)
 * [Metaverse Asset Components](https://github.com/ReachCloudDevelopers/MetaverseCloudEngine.Unity.SdkInstaller/wiki/Metaverse-Assets-(Components-Documentation))
+
+Support & Limitations
+* [Supported Render Pipelines](https://github.com/ReachCloudDevelopers/MetaverseCloudEngine.Unity.SdkInstaller/wiki/Supported-Render-Pipelines)
