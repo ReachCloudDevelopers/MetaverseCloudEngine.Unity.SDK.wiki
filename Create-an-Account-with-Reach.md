@@ -1,3 +1,19 @@
+# From Unity Editor
+
+1. Select the "REACH Explorer" tab from Unity. And navigate to "Windows > Account".
+
+![image](https://user-images.githubusercontent.com/14853489/187988068-9c47ca33-58e6-4061-a612-6dbd938e8771.png)
+
+2. Then click on "Don't have an account?"
+
+![image](https://user-images.githubusercontent.com/14853489/187988201-90f3d1ee-f42a-478e-aebc-b574e90e7e58.png)
+
+3. Enter your account information and press "Register" when finished.
+
+![image](https://user-images.githubusercontent.com/14853489/187988336-0e162964-ad31-4ce2-a73c-4a4d0969fa1a.png)
+
+4. After finishing the email verification, you may now log in via the login screen!
+
 # From the App
 
 1. Navigate to the REACH Explorer app.
@@ -14,19 +30,3 @@
 ![image](https://user-images.githubusercontent.com/14853489/187987868-f9061f8a-4e62-4327-99a2-b1d375f4b969.png)
 
 5. After finishing the email verification, you may now log in via the login screen!
-
-# From Unity Editor
-
-1. Select the "REACH Explorer" tab from Unity. And navigate to "Windows > Account".
-
-![image](https://user-images.githubusercontent.com/14853489/187988068-9c47ca33-58e6-4061-a612-6dbd938e8771.png)
-
-2. Then click on "Don't have an account?"
-
-![image](https://user-images.githubusercontent.com/14853489/187988201-90f3d1ee-f42a-478e-aebc-b574e90e7e58.png)
-
-3. Enter your account information and press "Register" when finished.
-
-![image](https://user-images.githubusercontent.com/14853489/187988336-0e162964-ad31-4ce2-a73c-4a4d0969fa1a.png)
-
-4. After finishing the email verification, you may now log in via the login screen!
