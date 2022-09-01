@@ -1,4 +1,4 @@
-# From the app
+# From the App
 
 1. Navigate to the REACH Explorer app.
 2. Select the "Log In" button.
