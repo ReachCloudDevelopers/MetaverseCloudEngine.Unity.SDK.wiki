@@ -2,7 +2,7 @@
 
 ### Requirements
 
-* Unity 2021.3.x LTS: https://unity3d.com/get-unity/download
+* Unity 2022.1.x: https://unity3d.com/get-unity/download
 * Git (Latest Version): https://git-scm.com/downloads
 * .NET 6.0 SDK: https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/sdk-6.0.302-windows-x64-installer
 
